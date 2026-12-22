@@ -1,0 +1,9 @@
+NOTICE
+
+This repository is not entirely original work.
+
+The CSV files under data/ are the Tokyo Olympics dataset published on Kaggle. The MIT license applies to the notebook code only, not to that data.
+
+Nothing in this repository grants a license to third-party material it
+contains or depends on. Where a third party's terms apply, those terms govern
+that material.
